@@ -1,1 +1,1 @@
-![composition_overview](https://github.com/user-attachments/assets/01f02863-a746-4643-a529-d2493df02bd6)
+![Untitled Diagram drawio](https://github.com/user-attachments/assets/23ae19b8-805a-46fb-b9c4-124d32ea0c5c)
