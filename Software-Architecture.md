@@ -7,5 +7,6 @@ Two key components of PyPainter are the ZoomableWidget and the ImageProcessor. T
 
 The UML class diagram above is outdated, but it still illustrates the overall relationship between ImageProcessor and ZoomableWidget. The main application, previously named ScreenshotApp, has since been renamed to PyPainter, with the screenshot functionality extracted into a separate feature.
 
+### ImageProcessor
 
 ![uml_layer_list](https://github.com/user-attachments/assets/17dde081-2099-4d52-bd19-a1bdd0220d71)
